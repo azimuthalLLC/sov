@@ -21,7 +21,7 @@ jobs:
           ref: ${{ github.ref_name }}
           fetch-depth: 0
 
-      - name: Build Flipper app
+      - name: Main
         uses: flipperdevices/flipperzero-ufbt-action@v0.1
         id: build
         with:
@@ -31,6 +31,6 @@ jobs:
       - name: Upload FAP
         uses: actions/upload-artifact@v4
         with:
-          name: AES-SOV-FAP
+          name: sov(dev)
           path: ${{ steps.build.outputs.fap-artifacts }}
           if-no-files-found: error
