@@ -1,6 +1,6 @@
 
 App(
-    appid="AzimutalLLC",
+    appid="aes",
     name="Azimuthal",
     apptype=FlipperAppType.EXTERNAL,
 
