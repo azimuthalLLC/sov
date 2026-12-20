@@ -1,7 +1,7 @@
 
 App(
-    appid="aes",
-    name="Azimuth",
+    appid="AzimutalLLC",
+    name="Azimuthal",
     apptype=FlipperAppType.EXTERNAL,
 
     entry_point="sov_app",
@@ -9,7 +9,7 @@ App(
 
     fap_version="0.2",
     fap_description="",
-    fap_author="Azimuth_AI",
+    fap_author="AzimuthalLLC",
     fap_category="Tools",
     fap_icon="icons/sov_10px.png",
 
