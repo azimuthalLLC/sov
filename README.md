@@ -13,8 +13,6 @@ aa    ]8I  "8a,   ,a8"    `8b,d8'
     <img src="https://github.com/azimuthinc/sov/actions/workflows/build.yml/badge.svg" alt="Build">
   </a>
   <img src="https://img.shields.io/badge/ISO%20Version%20-1.5.1-blue?logo=" alt="ISO Version : 1.5.1">
-  <img src="https://img.shields.io/badge/Claude-D97757?logo=claude&logoColor=fff" alt="Claude">
-  <img src="https://custom-icon-badges.demolab.com/badge/ChatGPT-74aa9c?logo=openai&logoColor=white" alt="ChatGPT">
   <a href="https://github.com/azimuthalLLC/sov/releases/tag/AzimuthDEV">
     <img src="https://img.shields.io/badge/Releases-Version%3A%200.0.1-brightgreen?logo=Github" alt="Releases: Version: 0.0.1">
   </a>
