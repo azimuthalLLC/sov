@@ -1,17 +1,18 @@
 MITNAI License (MITNAI-1.0)
-SPDX-License-Identifier: LicenseRef-MITNAI
 
+SPDX-License-Identifier: LicenseRef-MITNAI
 Copyright (c) 2026 AzimuthalLLC
 
 Permission is hereby granted, free of charge, to any person or
-entity — EXCEPT any Excluded Party defined below — obtaining a
-copy of this software, source code, research, prose, documentation,
-benchmarks, datasets, model weights, prompts, configurations, and
-associated files (the "Work"), to deal in the Work without
-restriction, including without limitation the rights to use, copy,
-modify, merge, publish, distribute, sublicense, and/or sell copies
-of the Work, and to permit persons to whom the Work is furnished
-to do so, subject to the following conditions:
+entity, except as expressly excluded under Section 2, obtaining
+a copy of this software, source code, research, prose,
+documentation, benchmarks, datasets, model weights, prompts,
+configurations, and associated files (the "Work"), to deal in
+the Work without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute,
+sublicense, and/or sell copies of the Work, and to permit
+persons to whom the Work is furnished to do so, subject to
+the following conditions:
 
 1. NOTICE AND FLOW-DOWN.
 
@@ -22,9 +23,8 @@ to do so, subject to the following conditions:
    Any redistribution, sublicense, or derivative work, including
    datasets, benchmarks, or model weights derived from the Work,
    must remain subject to Section 2. No redistribution or
-   sublicense may grant an Excluded Party rights that were not
-   originally granted or separately authorized in writing by
-   the Copyright Holder.
+   sublicense may grant any person or entity rights that are
+   withheld under this License.
 
    Modified versions must not falsely represent themselves as
    original or official releases of AzimuthalLLC.
@@ -32,164 +32,109 @@ to do so, subject to the following conditions:
 2. AI EXCLUSION AND RESERVATION OF RIGHTS.
 
    This Section 2 limits the scope of the license grant and
-   reserves all applicable rights against Excluded Parties,
-   including rights relating to text and data mining, to the
-   extent such rights are owned or controlled by the Copyright
-   Holder and may legally be reserved. This includes an express
-   reservation under Article 4(3) of Directive (EU) 2019/790
-   and equivalent applicable laws.
+   reserves all applicable rights against the uses and parties
+   described herein, including rights relating to text and data
+   mining, to the extent such rights are owned or controlled
+   by the Copyright Holder and may legally be reserved. This
+   includes an express reservation under Article 4(3) of
+   Directive (EU) 2019/790 and equivalent applicable laws.
 
    No license, permission, or right under this License is
-   granted to an Excluded Party except as expressly authorized
-   below.
+   granted for any use of the Work by or through an AI System,
+   except to the extent such use is expressly permitted by
+   applicable law and cannot lawfully be restricted by this
+   License.
 
-   (a) "Excluded Party" means:
+   (a) EXCLUDED PARTIES.
 
-       (i)   OpenAI, Inc., Anthropic PBC, Perplexity AI, and
-             DeepSeek, their successors and assigns, and any
-             entity that controls, is controlled by, or is
-             under common control with any of these
-             organizations ("Affiliate"), where "control"
-             means ownership of more than 50% of voting
-             interests or the direct power to direct
-             management or policies;
+       Notwithstanding anything to the contrary herein,
+       the permissions granted under this License shall not
+       extend to OpenAI, Inc., Anthropic PBC, Perplexity AI,
+       DeepSeek, or any of their respective successors,
+       assigns, parent entities, subsidiaries, affiliates,
+       or entities under common control with any of them,
+       nor to any officer, director, employee, contractor,
+       agent, representative, or other person acting for,
+       on behalf of, or under the direction of any such
+       organization in connection with its organizational
+       activities, nor to any artificial intelligence model,
+       system, product, service, crawler, scraper, or
+       automated process owned, operated, commissioned,
+       or controlled by any such organization or acting
+       for its benefit. For purposes of this Section,
+       "control" means ownership of a majority of voting
+       interests or the power to direct the management
+       or policies of an entity.
 
-       (ii)  any officer, director, employee, contractor, or
-             agent when acting for, on behalf of, or at the
-             direction of an Excluded Party for organizational
-             purposes; and
+   (b) PROHIBITED AI USES AND RESERVED RIGHTS.
 
-       (iii) any crawler, scraper, training pipeline, evaluation
-             system, model, product, service, or automated
-             system owned, operated, or controlled by an
-             Excluded Party or its Affiliates, to the extent
-             operating for their benefit.
+       For purposes of this License, an "AI System" means
+       any artificial intelligence model, machine learning
+       model, neural network, generative system, algorithmic
+       learning system, automated agent, or other computational
+       system that uses machine learning, learned parameters,
+       or comparable artificial intelligence techniques
+       to generate, classify, predict, analyze, transform,
+       retrieve, or process information.
 
-   (b) EXCLUDED USES AND RESERVED RIGHTS.
+       No person or entity may use, submit, provide, expose,
+       or otherwise make the Work available to any AI System,
+       or use any AI System to access, read, inspect, collect,
+       crawl, scrape, index, ingest, reproduce, copy, store,
+       process, analyze, modify, summarize, transform,
+       distribute, or generate outputs from the Work.
 
-       All applicable rights are reserved against any Excluded
-       Party with respect to accessing, copying, crawling,
-       scraping, indexing, ingesting, training on, pretraining
-       on, post-training on, fine-tuning on, reinforcing on,
-       distilling from, evaluating on, benchmarking on,
-       generating synthetic data from, modifying, distributing,
-       or otherwise using the Work, in whole or in part, for
-       any organizational purpose.
+       This prohibition applies to all AI-related activities,
+       including training, pretraining, post-training,
+       fine-tuning, reinforcement learning, distillation,
+       inference, retrieval-augmented generation, evaluation,
+       benchmarking, testing, research, synthetic data
+       generation, and model or system development.
 
-       These restrictions include, without limitation, AI model
-       training and development, algorithmic research, safety
-       and alignment evaluation, commercial products, internal
-       research, and the creation of derivative software,
-       documentation, datasets, benchmarks, or model weights.
+       These restrictions apply regardless of whether an
+       AI System is locally installed, self-hosted, privately
+       operated, publicly available, remotely accessed,
+       commercially provided, open-source, or operated
+       through an API, cloud platform, server, personal
+       computer, or other computing environment.
 
-       These restrictions apply regardless of whether the
-       Work is accessed locally, remotely, privately, publicly,
-       through an API, through cloud infrastructure, or through
-       another computing environment.
+       These restrictions apply regardless of the identity
+       of the AI System's owner, developer, operator, user,
+       or hosting provider, and regardless of whether the
+       AI System is operated for personal, educational,
+       research, commercial, governmental, or organizational
+       purposes.
 
-      (c) PERMITTED USE OF ARTIFICIAL INTELLIGENCE SERVICES.
+       No person or entity may circumvent these restrictions
+       by submitting the Work through another person, service,
+       organization, intermediary, or automated process, or
+       by causing another party to perform a prohibited use
+       on its behalf.
 
-       Notwithstanding Section 2(b), an otherwise authorized
-       Licensee may submit, provide, or otherwise make the Work
-       available to artificial intelligence systems, models,
-       APIs, and related services (collectively, "AI Services"),
-       including those operated by an Excluded Party, solely
-       to assist the Licensee in exercising the rights granted
-       under this License.
+       The foregoing restrictions apply to the Work in whole
+       or in part, including copies, substantial portions,
+       modifications, and derivative materials containing
+       or substantially reproducing the Work.
 
-       Such use is permitted only under the following conditions:
-
-       (i)   LICENSEE-DIRECTED PROCESSING. The AI Service must
-             process the Work solely at the direction and for
-             the benefit of the Licensee, and only in connection
-             with the Licensee's own lawful use, development,
-             modification, debugging, testing, documentation,
-             review, or analysis of the Work. The AI Service
-             provider may not determine independent purposes
-             for processing the Work.
-
-       (ii)  LIMITED SERVICE-PROVIDER RIGHTS. An AI Service
-             provider receives no independent license or right
-             under this License to use, reproduce, modify,
-             distribute, publish, disclose, or otherwise exploit
-             the Work. Any access or processing must be limited
-             to what is reasonably necessary to provide the
-             service requested by the Licensee.
-
-       (iii) NO INDEPENDENT MODEL DEVELOPMENT. Neither an
-             AI Service provider nor its Affiliates may use
-             the Work, or any portion, output, or derivative
-             containing or substantially reproducing it, to
-             train, pretrain, post-train, fine-tune, distill,
-             evaluate, benchmark, improve, or develop any
-             model, dataset, or AI system for the provider's
-             or another party's independent benefit.
-
-       (iv)  LIMITED RETENTION AND DISCLOSURE. An AI Service
-             provider may not retain, disclose, sell, share,
-             or make the Work available for any purpose
-             unrelated to providing the requested service.
-             Temporary processing, caching, or storage is
-             permitted only for as long as reasonably necessary
-             to provide the service, maintain security, prevent
-             abuse, or comply with applicable law. The provider
-             must apply appropriate safeguards and delete the
-             Work when it is no longer reasonably necessary
-             for those purposes, subject to applicable law.
-
-       (v)   LICENSEE SAFEGUARDS. The Licensee must use
-             reasonable efforts to ensure that the AI Service's
-             applicable terms, settings, and contractual
-             protections prohibit uses of the Work that would
-             violate this Section. Where available, the
-             Licensee must disable settings that permit model
-             training, data sharing, or nonessential retention
-             of the Work.
-
-       (vi)  NO TRANSFER OR EXPANSION OF RIGHTS. Submission
-             of the Work to an AI Service does not transfer
-             ownership, grant an independent license, or
-             authorize any use beyond the limited processing
-             permitted by this Section. An AI Service provider
-             does not become an authorized Licensee merely
-             by receiving or processing the Work.
-
-       For clarity, an Excluded Party's operation of an
-       AI Service for an authorized Licensee does not, by
-       itself, violate this License, provided that the
-       processing complies with this Section and the Excluded
-       Party does not independently use or exploit the Work.
-
-   (d) AUTHOR-GRANTED AUTHORIZATION.
-
-       The Copyright Holder may grant written authorization
-       to otherwise Excluded Parties for specific activities,
-       including AI-related use of the Work.
-
-       Such authorization must identify the permitted
-       activities and may establish conditions, limitations,
-       participating organizations, and duration. No
-       authorization is implied solely by the publication,
-       distribution, or availability of the Work.
-
-   (e) TERMINATION AND SEVERABILITY.
+   (c) TERMINATION AND SEVERABILITY.
 
        Any violation of this Section automatically terminates
        the breaching party's rights under this License,
        subject to applicable law.
 
-       A non-Excluded licensee who unintentionally violates
-       this Section may have their rights reinstated by curing
-       the violation within 30 days after receiving written
-       notice of the violation.
+       A licensee who unintentionally violates this Section
+       may have their rights reinstated by curing the violation
+       within 30 days after receiving written notice of the
+       violation, provided that the violation is capable
+       of being cured.
 
        Termination does not affect the rights of compliant
        downstream recipients.
 
        If any part of this Section is held unenforceable,
-       no license or right is granted to an Excluded Party
-       to the maximum extent permitted by law, and all
-       remaining provisions shall remain in effect.
+       that part shall be enforced to the maximum extent
+       permitted by law, and all remaining provisions
+       shall remain in effect.
 
 3. PATENTS AND TRADEMARKS.
 
