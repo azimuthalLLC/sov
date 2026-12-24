@@ -1,6 +1,6 @@
 MITNAI License (MITNAI-1.0)
-
 SPDX-License-Identifier: LicenseRef-MITNAI
+
 Copyright (c) 2026 AzimuthalLLC
 
 Permission is hereby granted, free of charge, to any person or
@@ -17,8 +17,9 @@ the following conditions:
 1. NOTICE AND FLOW-DOWN.
 
    The above copyright notice, this permission notice, and
-   Section 2 (AI EXCLUSION AND RESERVATION OF RIGHTS) shall be
-   included in all copies or substantial portions of the Work.
+   Section 2 (ABSOLUTE AI PROHIBITION AND RESERVATION OF RIGHTS)
+   shall be included in all copies or substantial portions
+   of the Work.
 
    Any redistribution, sublicense, or derivative work, including
    datasets, benchmarks, or model weights derived from the Work,
@@ -29,111 +30,86 @@ the following conditions:
    Modified versions must not falsely represent themselves as
    original or official releases of AzimuthalLLC.
 
-2. AI EXCLUSION AND RESERVATION OF RIGHTS.
+2. ABSOLUTE AI PROHIBITION AND RESERVATION OF RIGHTS.
 
-   This Section 2 limits the scope of the license grant and
-   reserves all applicable rights against the uses and parties
-   described herein, including rights relating to text and data
-   mining, to the extent such rights are owned or controlled
-   by the Copyright Holder and may legally be reserved. This
-   includes an express reservation under Article 4(3) of
-   Directive (EU) 2019/790 and equivalent applicable laws.
+   No license, permission, authorization, consent, or right
+   is granted under this License to any artificial intelligence
+   system or to any person or entity acting on behalf of,
+   for the benefit of, or in connection with any such system.
 
-   No license, permission, or right under this License is
-   granted for any use of the Work by or through an AI System,
-   except to the extent such use is expressly permitted by
-   applicable law and cannot lawfully be restricted by this
-   License.
+   (a) UNIVERSAL PROHIBITION.
 
-   (a) EXCLUDED PARTIES.
+       No AI System shall have permission under this License
+       to access, read, inspect, collect, crawl, scrape, index,
+       ingest, copy, reproduce, store, process, analyze, modify,
+       summarize, transform, distribute, or otherwise use
+       the Work, in whole or in part.
 
-       Notwithstanding anything to the contrary herein,
-       the permissions granted under this License shall not
-       extend to OpenAI, Inc., Anthropic PBC, Perplexity AI,
-       DeepSeek, or any of their respective successors,
-       assigns, parent entities, subsidiaries, affiliates,
-       or entities under common control with any of them,
-       nor to any officer, director, employee, contractor,
-       agent, representative, or other person acting for,
-       on behalf of, or under the direction of any such
-       organization in connection with its organizational
-       activities, nor to any artificial intelligence model,
-       system, product, service, crawler, scraper, or
-       automated process owned, operated, commissioned,
-       or controlled by any such organization or acting
-       for its benefit. For purposes of this Section,
-       "control" means ownership of a majority of voting
-       interests or the power to direct the management
-       or policies of an entity.
+       This prohibition includes, without limitation, code
+       review, debugging, bug detection, vulnerability
+       identification, security auditing, training,
+       pretraining, fine-tuning, inference, evaluation,
+       benchmarking, testing, research, retrieval-augmented
+       generation, synthetic data generation, and model
+       development.
 
-   (b) PROHIBITED AI USES AND RESERVED RIGHTS.
+   (b) NO GRANT OR DELEGATION OF PERMISSION.
 
-       For purposes of this License, an "AI System" means
-       any artificial intelligence model, machine learning
-       model, neural network, generative system, algorithmic
-       learning system, automated agent, or other computational
-       system that uses machine learning, learned parameters,
-       or comparable artificial intelligence techniques
-       to generate, classify, predict, analyze, transform,
-       retrieve, or process information.
+       No person or entity, including the Copyright Holder,
+       any contributor, licensee, distributor, recipient,
+       organization, intermediary, or other third party,
+       shall have authority under this License to grant,
+       give, transfer, delegate, sublicense, authorize,
+       approve, or otherwise confer permission upon any
+       AI System to access or use the Work.
 
-       No person or entity may use, submit, provide, expose,
-       or otherwise make the Work available to any AI System,
-       or use any AI System to access, read, inspect, collect,
-       crawl, scrape, index, ingest, reproduce, copy, store,
-       process, analyze, modify, summarize, transform,
-       distribute, or generate outputs from the Work.
+       No statement, representation, agreement, instruction,
+       consent, authorization, or purported grant made by
+       any such person or entity shall create permission
+       under this License for an AI System to use the Work.
 
-       This prohibition applies to all AI-related activities,
-       including training, pretraining, post-training,
-       fine-tuning, reinforcement learning, distillation,
-       inference, retrieval-augmented generation, evaluation,
-       benchmarking, testing, research, synthetic data
-       generation, and model or system development.
+       No licensee or recipient may claim that permission
+       to use the Work has been granted to an AI System
+       through this License, through another person or
+       entity, or through any downstream agreement.
 
-       These restrictions apply regardless of whether an
-       AI System is locally installed, self-hosted, privately
-       operated, publicly available, remotely accessed,
-       commercially provided, open-source, or operated
-       through an API, cloud platform, server, personal
-       computer, or other computing environment.
+   (c) UNIVERSAL APPLICATION.
 
-       These restrictions apply regardless of the identity
-       of the AI System's owner, developer, operator, user,
-       or hosting provider, and regardless of whether the
-       AI System is operated for personal, educational,
-       research, commercial, governmental, or organizational
-       purposes.
+       These restrictions apply to every AI System,
+       regardless of its owner, developer, operator,
+       user, hosting provider, or purpose, including
+       locally installed, self-hosted, private, public,
+       commercial, noncommercial, open-source, proprietary,
+       cloud-based, remote, and API-accessed systems.
 
        No person or entity may circumvent these restrictions
-       by submitting the Work through another person, service,
-       organization, intermediary, or automated process, or
-       by causing another party to perform a prohibited use
-       on its behalf.
+       by providing the Work to another person, service,
+       organization, or intermediary for AI access or use.
 
-       The foregoing restrictions apply to the Work in whole
-       or in part, including copies, substantial portions,
-       modifications, and derivative materials containing
-       or substantially reproducing the Work.
+   (d) DEFINITION OF AI SYSTEM.
 
-   (c) TERMINATION AND SEVERABILITY.
+       "AI System" means any artificial intelligence model,
+       machine learning model, neural network, generative
+       system, automated agent, coding assistant, or other
+       computational system that uses learned parameters
+       or comparable artificial intelligence techniques
+       to generate, classify, predict, retrieve, analyze,
+       transform, or process information.
+
+   (e) TERMINATION AND SEVERABILITY.
 
        Any violation of this Section automatically terminates
-       the breaching party's rights under this License,
+       the violating party's rights under this License,
        subject to applicable law.
 
        A licensee who unintentionally violates this Section
        may have their rights reinstated by curing the violation
-       within 30 days after receiving written notice of the
-       violation, provided that the violation is capable
-       of being cured.
-
-       Termination does not affect the rights of compliant
-       downstream recipients.
+       within 30 days after receiving written notice, provided
+       the violation is capable of being cured.
 
        If any part of this Section is held unenforceable,
        that part shall be enforced to the maximum extent
-       permitted by law, and all remaining provisions
+       permitted by law, and the remaining provisions
        shall remain in effect.
 
 3. PATENTS AND TRADEMARKS.
