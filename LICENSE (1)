@@ -1,0 +1,104 @@
+MITNAI License (MITNAI-1.0)
+
+SPDX-License-Identifier: LicenseRef-MITNAI
+
+Copyright (c) 2026 AzimuthalLLC
+
+Permission is hereby granted, free of charge, to any person or
+entity obtaining a copy of this software, source code, research,
+prose, documentation, benchmarks, datasets, model weights, prompts,
+configurations, and associated files (the "Work"), to deal in the
+Work without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or
+sell copies of the Work, and to permit persons to whom the Work is
+furnished to do so, subject to the following conditions:
+
+1. NOTICE AND FLOW-DOWN.
+
+   The above copyright notice, this permission notice, and Section 2
+   shall be included in all copies or substantial portions of the
+   Work. Any redistribution, sublicense, or derivative work,
+   including datasets, benchmarks, or model weights derived from the
+   Work, remains subject to Section 2, and no redistribution or
+   sublicense may grant rights that this License withholds. Modified
+   versions must not be represented as original or official releases
+   of AzimuthalLLC.
+
+2. ABSOLUTE AI PROHIBITION AND RESERVATION OF RIGHTS.
+
+   Notwithstanding anything to the contrary in this License, no
+   permission, consent, or right is granted to any AI System, or to
+   any person or entity acting on behalf of, for the benefit of, or
+   in connection with an AI System, to access, read, inspect,
+   collect, crawl, scrape, index, ingest, copy, reproduce, store,
+   process, analyze, modify, summarize, transform, distribute, or
+   otherwise use the Work, in whole or in part. This includes,
+   without limitation, code review, debugging, bug detection,
+   vulnerability identification, security auditing, training,
+   pretraining, fine-tuning, inference, evaluation, benchmarking,
+   testing, research, retrieval-augmented generation, synthetic data
+   generation, and model development.
+
+   No person or entity, including the Copyright Holder, any
+   contributor, licensee, distributor, recipient, or intermediary,
+   has authority under this License to grant, transfer, delegate,
+   sublicense, authorize, or approve any such permission. No
+   statement, agreement, instruction, or course of dealing creates
+   it, and no one may circumvent this Section by providing the Work
+   to another person, service, or intermediary for AI access or use.
+
+   "AI System" means any artificial intelligence or machine learning
+   model, neural network, generative system, automated agent, coding
+   assistant, or other computational system that uses learned
+   parameters or comparable techniques to generate, classify,
+   predict, retrieve, analyze, transform, or process information.
+   This Section applies to every AI System, regardless of its owner,
+   operator, user, host, or purpose, and whether it is local or
+   remote, private or public, commercial or noncommercial, or
+   open-source or proprietary.
+
+   All rights not expressly granted are reserved, to the extent
+   permitted by law, including text and data mining rights under
+   Article 4(3) of Directive (EU) 2019/790 and equivalent laws.
+
+3. TERMINATION.
+
+   Any violation of this License automatically terminates the
+   violating party's rights under it, subject to applicable law. A
+   licensee who unintentionally violates it may have those rights
+   reinstated by curing the violation within 30 days after written
+   notice, if the violation can be cured. Termination does not affect
+   the rights of compliant downstream recipients. Sections 2 and
+   4 through 6 survive termination.
+
+4. PATENTS AND TRADEMARKS.
+
+   No express or implied patent license is granted under this
+   License. No permission is granted to use the trademarks, service
+   marks, logos, trade names, or other branding of AzimuthalLLC, and
+   the names of AzimuthalLLC and its contributors may not be used to
+   endorse or promote derivative products without prior written
+   permission.
+
+5. GENERAL PROVISIONS.
+
+   If any provision of this License is held invalid or
+   unenforceable, it shall be enforced to the maximum extent
+   permitted by law, and the remaining provisions shall remain in
+   full force and effect. No failure or delay in enforcing a
+   provision waives it. This License is the entire license for the
+   Work and grants no rights by implication, estoppel, or otherwise.
+   Ambiguities regarding Section 2 are to be read in favor of
+   reserving rights. Headings are for convenience only.
+
+6. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND
+   NONINFRINGEMENT. TO THE MAXIMUM EXTENT PERMITTED BY LAW, IN NO
+   EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY, INCLUDING ANY DIRECT,
+   INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES, WHETHER
+   IN CONTRACT, TORT, OR OTHERWISE, ARISING FROM, OUT OF, OR IN
+   CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
