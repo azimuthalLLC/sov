@@ -1,4 +1,4 @@
-# .sov container (v1), little-endian
+# .sov container (v2), little-endian
 
 | Offset | Size | Field |
 |---|---|---|
