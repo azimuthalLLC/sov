@@ -1,142 +1,110 @@
 MITNAI License (MITNAI-1.0)
+
 SPDX-License-Identifier: LicenseRef-MITNAI
 
 Copyright (c) 2026 AzimuthalLLC
 
-Permission is hereby granted, free of charge, to any person or
-entity, except as expressly excluded under Section 2, obtaining
-a copy of this software, source code, research, prose,
-documentation, benchmarks, datasets, model weights, prompts,
-configurations, and associated files (the "Work"), to deal in
-the Work without restriction, including without limitation the
-rights to use, copy, modify, merge, publish, distribute,
-sublicense, and/or sell copies of the Work, and to permit
-persons to whom the Work is furnished to do so, subject to
-the following conditions:
 
-1. NOTICE AND FLOW-DOWN.
+GRANT OF PERMISSION
 
-   The above copyright notice, this permission notice, and
-   Section 2 (ABSOLUTE AI PROHIBITION AND RESERVATION OF RIGHTS)
-   shall be included in all copies or substantial portions
-   of the Work.
+Permission is granted, free of charge, to any person or entity who
+obtains a copy of the Work to use, copy, modify, merge, publish,
+distribute, sublicense and sell copies of the Work, and to permit
+others to do so, subject to the conditions below.
 
-   Any redistribution, sublicense, or derivative work, including
-   datasets, benchmarks, or model weights derived from the Work,
-   must remain subject to Section 2. No redistribution or
-   sublicense may grant any person or entity rights that are
-   withheld under this License.
+"Work" means this software, its source code, and its associated
+files, including research, prose, documentation, benchmarks,
+datasets, model weights, prompts and configurations.
 
-   Modified versions must not falsely represent themselves as
-   original or official releases of AzimuthalLLC.
+"Copyright Holder" means AzimuthalLLC.
 
-2. ABSOLUTE AI PROHIBITION AND RESERVATION OF RIGHTS.
 
-   No license, permission, authorization, consent, or right
-   is granted under this License to any artificial intelligence
-   system or to any person or entity acting on behalf of,
-   for the benefit of, or in connection with any such system.
+1. NOTICE AND FLOW-DOWN
 
-   (a) UNIVERSAL PROHIBITION.
+(a) All copies or substantial portions of the Work must include the
+    copyright notice, the Grant of Permission and Sections 1 and 2.
 
-       No AI System shall have permission under this License
-       to access, read, inspect, collect, crawl, scrape, index,
-       ingest, copy, reproduce, store, process, analyze, modify,
-       summarize, transform, distribute, or otherwise use
-       the Work, in whole or in part.
+(b) Every redistribution, sublicense or derivative work, including
+    datasets, benchmarks or model weights derived from the Work,
+    remains subject to Section 2.
 
-       This prohibition includes, without limitation, code
-       review, debugging, bug detection, vulnerability
-       identification, security auditing, training,
-       pretraining, fine-tuning, inference, evaluation,
-       benchmarking, testing, research, retrieval-augmented
-       generation, synthetic data generation, and model
-       development.
+(c) No redistribution or sublicense may grant rights that this
+    License withholds.
 
-   (b) NO GRANT OR DELEGATION OF PERMISSION.
+(d) Modified versions must not be presented as original or official
+    releases of AzimuthalLLC.
 
-       No person or entity, including the Copyright Holder,
-       any contributor, licensee, distributor, recipient,
-       organization, intermediary, or other third party,
-       shall have authority under this License to grant,
-       give, transfer, delegate, sublicense, authorize,
-       approve, or otherwise confer permission upon any
-       AI System to access or use the Work.
 
-       No statement, representation, agreement, instruction,
-       consent, authorization, or purported grant made by
-       any such person or entity shall create permission
-       under this License for an AI System to use the Work.
+2. AI PROHIBITION AND RESERVATION OF RIGHTS
 
-       No licensee or recipient may claim that permission
-       to use the Work has been granted to an AI System
-       through this License, through another person or
-       entity, or through any downstream agreement.
+(a) Definition. "AI System" means any artificial intelligence model,
+    machine learning model, neural network, generative system,
+    automated agent, coding assistant or other computational system
+    that uses learned parameters or comparable AI techniques to
+    generate, classify, predict, retrieve, analyze, transform or
+    process information.
 
-   (c) UNIVERSAL APPLICATION.
+(b) Prohibition. This License gives no AI System, and no person
+    acting for, for the benefit of, or in connection with an AI
+    System, any permission to access, read, inspect, collect, crawl,
+    scrape, index, ingest, copy, reproduce, store, process, analyze,
+    modify, summarize, transform, distribute or otherwise use all or
+    part of the Work.
 
-       These restrictions apply to every AI System,
-       regardless of its owner, developer, operator,
-       user, hosting provider, or purpose, including
-       locally installed, self-hosted, private, public,
-       commercial, noncommercial, open-source, proprietary,
-       cloud-based, remote, and API-accessed systems.
+    This includes code review, debugging, bug detection,
+    vulnerability identification, security auditing, training,
+    pretraining, fine-tuning, inference, evaluation, benchmarking,
+    testing, research, retrieval-augmented generation, synthetic data
+    generation and model development.
 
-       No person or entity may circumvent these restrictions
-       by providing the Work to another person, service,
-       organization, or intermediary for AI access or use.
+    It applies to every AI System, whoever owns or operates it and
+    wherever it runs: local or remote, private or public, commercial
+    or noncommercial, open-source or proprietary.
 
-   (d) DEFINITION OF AI SYSTEM.
+(c) No permission by anyone. No person or entity, including the
+    Copyright Holder, any contributor, licensee, distributor,
+    recipient, organization or intermediary, has authority under this
+    License to grant, transfer, delegate, sublicense, approve or
+    otherwise give any AI System permission to access or use the
+    Work. No statement, agreement, instruction or consent creates
+    such permission, and no one may get around this Section by
+    passing the Work to someone else for AI use.
 
-       "AI System" means any artificial intelligence model,
-       machine learning model, neural network, generative
-       system, automated agent, coding assistant, or other
-       computational system that uses learned parameters
-       or comparable artificial intelligence techniques
-       to generate, classify, predict, retrieve, analyze,
-       transform, or process information.
+(d) Reserved rights. All rights not granted are reserved, to the
+    extent the law allows, including text and data mining rights
+    under Article 4(3) of Directive (EU) 2019/790 and equivalent
+    laws.
 
-   (e) TERMINATION AND SEVERABILITY.
+(e) Termination. A violation of this Section ends the violator's
+    rights under this License, subject to applicable law. An
+    unintentional violation that can be cured is forgiven if it is
+    cured within 30 days after written notice. Termination does not
+    affect the rights of compliant downstream recipients.
 
-       Any violation of this Section automatically terminates
-       the violating party's rights under this License,
-       subject to applicable law.
+(f) Severability. If part of this Section is unenforceable, that part
+    applies to the maximum extent the law permits, and the rest stays
+    in effect.
 
-       A licensee who unintentionally violates this Section
-       may have their rights reinstated by curing the violation
-       within 30 days after receiving written notice, provided
-       the violation is capable of being cured.
 
-       If any part of this Section is held unenforceable,
-       that part shall be enforced to the maximum extent
-       permitted by law, and the remaining provisions
-       shall remain in effect.
+3. PATENTS AND TRADEMARKS
 
-3. PATENTS AND TRADEMARKS.
+(a) No patent license, express or implied, is granted unless the
+    Copyright Holder authorizes it in writing.
 
-   No express or implied patent license is granted under
-   this License. Nothing in this License grants permission
-   to exercise patent rights owned or controlled by the
-   Copyright Holder, except where expressly authorized
-   in writing.
+(b) No right is granted to use AzimuthalLLC's trademarks, logos,
+    trade names or other branding.
 
-   This License does not grant permission to use the
-   trademarks, service marks, logos, trade names, or other
-   branding associated with AzimuthalLLC.
+(c) The names of AzimuthalLLC and its contributors may not be used to
+    endorse or promote derivative products without prior written
+    permission.
 
-   The name AzimuthalLLC or the names of its contributors
-   shall not be used to endorse or promote derivative
-   products without prior written permission.
 
-4. DISCLAIMER.
+4. DISCLAIMER
 
-   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
-   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
-   WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
-   PURPOSE AND NONINFRINGEMENT.
-
-   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
-   LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
-   IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-   OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER
-   DEALINGS IN THE WORK.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
