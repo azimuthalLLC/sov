@@ -51,6 +51,8 @@ The session key exists only in RAM, and auto-locks after idle.
 
 Data lives in `/ext/apps_data/sov/`. Format: [docs/FORMAT.md](docs/FORMAT.md).
 
+**BEFORE MAKING CHANGES READ LICENSE FIRST.**
+
 ## Build
 ```
 pip install ufbt
