@@ -16,6 +16,10 @@ aa    ]8I  "8a,   ,a8"    `8b,d8'
   <a href="https://github.com/azimuthalLLC/sov/releases/tag/AzimuthDEV">
     <img src="https://img.shields.io/badge/Releases-Version%3A%200.0.1-brightgreen?logo=Github" alt="Releases: Version: 0.0.1">
   </a>
+<p align="center">
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MITNAI--1.0-red.svg" alt="License: MITNAI-1.0" />
+  </a>
 </p>
 
 
