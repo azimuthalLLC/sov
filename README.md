@@ -64,7 +64,6 @@ Data lives in `/ext/apps_data/sov/`. Format: [docs/FORMAT.md](docs/FORMAT.md).
 ```
 pip install ufbt
 ufbt            
-ufbt launch    
 ```
 
 Crypto calls marked `[HAL]` in `lib/sov_crypto.c` may need small edits for your firmware.
