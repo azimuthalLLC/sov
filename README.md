@@ -18,7 +18,7 @@ aa    ]8I  "8a,   ,a8"    `8b,d8'
   </a>
 <p align="center">
   <a href="./LICENSE">
-    <img src="https://img.shields.io/badge/License-MITNAI--1.0-red.svg" alt="License: MITNAI-1.0" />
+    <img src="https://img.shields.io/badge/License-AiRL--1.0-red.svg" alt="License: AiRL-1.0" />
   </a>
 </p>
 
